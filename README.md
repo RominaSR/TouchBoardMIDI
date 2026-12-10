@@ -48,3 +48,6 @@ python3 app.py
 ```
 
 5. Open Ableton Live (or any instrument or DAW) and select the IAC Driver as MIDI input.
+
+## License
+[MIT](LICENSE)
