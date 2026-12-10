@@ -1,8 +1,24 @@
-🌿 Touch Board MIDI App 
+# 🌿 Touch Board MIDI: listening to plants
 
-A lightweight Python app that transforms capacitive sensor data from the Bare Conductive Touch Board into MIDI notes in real time.
+> **▶ Try it in your browser: [plant-sonification.pages.dev](https://plant-sonification.pages.dev)**
+> Fifteen days of electrical signals from 8 plants, turned into music. Choose which plants play, the variation that triggers a note, the scale (major, minor, Dorian, Lydian, blues…), the tempo and each plant's sound. No installation needed.
 
-🎛 Features
+This repository contains two things:
+
+| | What it is | Where |
+|---|---|---|
+| **Interactive simulator** | Web page that sonifies real recordings (8 plants, one measurement every 5 minutes, made with a different device than the Touch Board) | [`demo/`](demo/) · [live](https://plant-sonification.pages.dev) |
+| **Touch Board MIDI app** | Python app that turns live signals from electrodes on plants, read by a Bare Conductive Touch Board, into MIDI notes | [`app.py`](app.py), below |
+
+The simulator follows the same idea as the app: a note plays when a signal changes by more than a threshold between two readings. It can also send MIDI (plant n → channel n) to Max, Ableton Live or any DAW. It runs entirely in the browser, with no external requests, and is served with a strict Content-Security-Policy ([`demo/_headers`](demo/_headers)).
+
+---
+
+## Touch Board MIDI app
+
+A lightweight Python app that transforms the signals of electrodes placed on plants, read by a Bare Conductive Touch Board, into MIDI notes in real time.
+
+### 🎛 Features
 
 - Sensor-to-MIDI note mapping with real-time UI
 - Adjustable threshold and MIDI routing
@@ -10,13 +26,13 @@ A lightweight Python app that transforms capacitive sensor data from the Bare Co
 - Works **100% offline** (no internet required)
 - Perfect for live performances, interactive installations, and sound design
 
-✅ Requirements
+### ✅ Requirements
 
 - macOS with IAC Driver enabled (for MIDI routing)
 - Python 3.8+ and pip
 - Bare Conductive Touch Board (connected via USB)
 
-🛠 Setup
+### 🛠 Setup
 
 1. Clone this repository or download the files
 2. Connect the Touch Board via USB

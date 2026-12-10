@@ -1,0 +1,9 @@
+# Security headers added by Cloudflare Pages to every response.
+# The page has no external resources: scripts and styles are allowed only by their exact hash.
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'sha256-JpAEGfBU1RYQafylB08yELKKGI5mszpXb6qCg/aTWFs='; style-src 'sha256-4LfVOUPGSHxCVTf7yfM+8eWs26cTMl8YWvqjR4t9Amk='; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), midi=(self)
+  Cross-Origin-Opener-Policy: same-origin
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
