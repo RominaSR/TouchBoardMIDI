@@ -22,10 +22,13 @@ A lightweight Python app that transforms capacitive sensor data from the Bare Co
 2. Connect the Touch Board via USB
 3. Enable the IAC Driver on macOS 
    → _Audio MIDI Setup > Window > Show MIDI Studio > Double-click IAC Driver > Check "Device is online"_
-4. Use Live or your preferred instruments
-
-4. Open a terminal and run:
+4. Open a terminal in the project folder and run:
 
 ```bash
-pip install -r requirements.txt
+python3 -m venv venv              # create an isolated Python environment (once)
+source venv/bin/activate          # activate it
+pip install -r requirements.txt   # install pyserial, mido, python-rtmidi
 python3 app.py
+```
+
+5. Open Ableton Live (or any instrument or DAW) and select the IAC Driver as MIDI input.

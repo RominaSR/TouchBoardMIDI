@@ -1,4 +1,10 @@
-echo "venv/" >> .gitignore
-echo "__pycache__/" >> .gitignore
-echo "*.pyc" >> .gitignore
-echo "*.DS_Store" >> .gitignore
+# Python virtual environment: each person creates their own (python3 -m venv venv)
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# macOS folder metadata
+.DS_Store
